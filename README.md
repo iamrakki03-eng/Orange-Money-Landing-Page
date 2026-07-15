@@ -8,10 +8,9 @@ This project was built to practice and demonstrate my frontend development skill
 
 ## 🚀 Live Demo
 
-```
 https://orange-money-landing-page.vercel.app/
 
-```
+
 
 ---
 
@@ -131,11 +130,11 @@ Some design concepts applied:
 
 ## 📱 Screenshots
 
-```
+
 ![Desktop Preview](./Images/Site-Preview/Desktop-Preview.png)
 
 ![Mobile Preview](./Images/Site-Preview/Mobile-Preview.png)
-```
+
 
 ---
 
